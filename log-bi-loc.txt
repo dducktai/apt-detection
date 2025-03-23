@@ -1,0 +1,15 @@
+** Sự kiện hệ thống an toàn (không có rủi ro bảo mật)
+Những sự kiện này thường là hoạt động bình thường của hệ thống và không liên quan đến tấn công APT:
+
+AVC (SELinux Access Vector Cache) - Chỉ hữu ích khi debugging SELinux.
+ANOM_PROMISCUOUS - Chỉ báo hiệu card mạng chuyển sang chế độ promiscuous.
+CONFIG_CHANGE - Cập nhật cấu hình auditd, không ảnh hưởng đến bảo mật.
+USER_LOGIN, USER_LOGOUT - Nếu là user hợp lệ, không cần quan tâm quá nhiều.
+SERVICE_START, SERVICE_STOP - Các dịch vụ khởi động hoặc dừng trong hoạt động bình thường.
+
+
+
+
+node: ten cua node, ctag, ttag, dia chi, loai node (file hay process), process id
+
+edge: node 1, node 2, operation, timestamp, 

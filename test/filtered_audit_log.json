@@ -1,0 +1,1550 @@
+[
+    {
+        "timestamp": "Wed Mar 19 16:06:16 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375176.880:6998): arch=c000003e syscall=59 success=yes exit=0 a0=7ffd6bddaf80 a1=285c00c9b6f0 a2=285c0007e100 a3=8 items=2 ppid=3180 pid=10635 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"sh\" exe=\"/usr/bin/dash\" subj=snap.code.code key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:06:16 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375176.883:6999): arch=c000003e syscall=59 success=yes exit=0 a0=5eed2d51a778 a1=5eed2d51a800 a2=5eed6535c518 a3=8 items=3 ppid=10635 pid=10636 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cpuUsage.sh\" exe=\"/usr/bin/bash\" subj=snap.code.code key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:06:16 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375176.885:7000): arch=c000003e syscall=59 success=yes exit=0 a0=611e11f1be40 a1=611e11f16de0 a2=611e11f16950 a3=611e11f17010 items=2 ppid=10636 pid=10637 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"sed\" exe=\"/usr/bin/sed\" subj=snap.code.code key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:06:16 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375176.888:7001): arch=c000003e syscall=59 success=yes exit=0 a0=611e11f18b20 a1=611e11f17200 a2=611e11f16950 a3=8 items=2 ppid=10636 pid=10638 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cat\" exe=\"/usr/bin/cat\" subj=snap.code.code key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:06:16 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375176.889:7002): arch=c000003e syscall=59 success=yes exit=0 a0=611e11f1b010 a1=611e11f1c4d0 a2=611e11f15780 a3=8 items=2 ppid=10636 pid=10639 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"sleep\" exe=\"/usr/bin/sleep\" subj=snap.code.code key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:06:17 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375177.892:7003): arch=c000003e syscall=59 success=yes exit=0 a0=611e11f1e8f0 a1=611e11f16780 a2=611e11f16950 a3=611e11f167d0 items=2 ppid=10636 pid=10641 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"sed\" exe=\"/usr/bin/sed\" subj=snap.code.code key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:06:17 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375177.895:7004): arch=c000003e syscall=59 success=yes exit=0 a0=611e11f1df30 a1=611e11f16f70 a2=611e11f16950 a3=8 items=2 ppid=10636 pid=10642 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cat\" exe=\"/usr/bin/cat\" subj=snap.code.code key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:13 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375533.959:7007): arch=c000003e syscall=59 success=yes exit=0 a0=5edd8d16d7a0 a1=5edd8e00a100 a2=5edd91cc8830 a3=0 items=2 ppid=1753 pid=10650 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"sh\" exe=\"/usr/bin/dash\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:13 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375533.963:7012): arch=c000003e syscall=59 success=yes exit=0 a0=57073d4921f0 a1=57073d491ee0 a2=57073d492038 a3=1 items=2 ppid=1753 pid=10650 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"env\" exe=\"/usr/bin/env\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:13 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375533.965:7013): arch=c000003e syscall=59 success=yes exit=0 a0=7ffcfb2c794a a1=7ffcfb2c6428 a2=65423d5e15d0 a3=75b1c7010098 items=2 ppid=1753 pid=10650 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"firefox\" exe=\"/usr/bin/snap\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:13 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375533.976:7014): arch=c000003e syscall=59 success=yes exit=0 a0=c0002c9f80 a1=c0003aad00 a2=c0002ef180 a3=c0005026e0 items=2 ppid=1753 pid=10650 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"snap\" exe=\"/snap/snapd/23771/usr/bin/snap\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:13 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375533.991:7015): arch=c000003e syscall=59 success=yes exit=0 a0=c0004eeab0 a1=c00050c5e8 a2=c000484380 a3=8 items=2 ppid=10650 pid=10664 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"snap-seccomp\" exe=\"/snap/snapd/23771/usr/lib/snapd/snap-seccomp\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.003:7016): arch=c000003e syscall=59 success=yes exit=0 a0=c000509600 a1=c000513060 a2=c000484c40 a3=8 items=2 ppid=10650 pid=10670 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"getent\" exe=\"/usr/bin/getent\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.005:7017): arch=c000003e syscall=59 success=yes exit=0 a0=c0005564e0 a1=c000551dc0 a2=c000484e00 a3=8 items=2 ppid=10650 pid=10671 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"getent\" exe=\"/usr/bin/getent\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.007:7018): arch=c000003e syscall=59 success=yes exit=0 a0=c0005565d0 a1=c000551ea0 a2=c000484fc0 a3=8 items=2 ppid=10650 pid=10672 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"getent\" exe=\"/usr/bin/getent\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.010:7019): arch=c000003e syscall=59 success=yes exit=0 a0=c000557500 a1=c0005792e0 a2=c000485180 a3=8 items=2 ppid=10650 pid=10673 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"getent\" exe=\"/usr/bin/getent\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.038:7020): arch=c000003e syscall=59 success=yes exit=0 a0=c000040330 a1=c00057c180 a2=c0002f0240 a3=c000156460 items=2 ppid=1753 pid=10650 auid=1000 uid=1000 gid=1000 euid=0 suid=0 fsuid=0 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"snap-confine\" exe=\"/snap/snapd/23771/usr/lib/snapd/snap-confine\" subj=/snap/snapd/23771/usr/lib/snapd/snap-confine key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.066:7022): arch=c000003e syscall=59 success=yes exit=0 a0=59af03c46370 a1=7ffec72c34e8 a2=59af03c52830 a3=1000 items=1 ppid=1753 pid=10650 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"snap-exec\" exe=\"/usr/lib/snapd/snap-exec\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.076:7023): arch=c000003e syscall=59 success=yes exit=0 a0=c0002d08c0 a1=c0002886d8 a2=c0002e9080 a3=c0002eb020 items=3 ppid=1753 pid=10650 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"desktop-launch\" exe=\"/usr/bin/bash\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.081:7024): arch=c000003e syscall=59 success=yes exit=0 a0=5b2934f36270 a1=5b2934f36b20 a2=5b2934f35530 a3=8 items=2 ppid=10650 pid=10691 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"date\" exe=\"/usr/bin/date\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.087:7025): arch=c000003e syscall=59 success=yes exit=0 a0=5b2934f39070 a1=5b2934f26eb0 a2=5b2934f3bbd0 a3=8 items=2 ppid=10650 pid=10692 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"chmod\" exe=\"/usr/bin/chmod\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.091:7026): arch=c000003e syscall=59 success=yes exit=0 a0=5b2934f3d2c0 a1=5b2934f3d430 a2=5b2934f3bbd0 a3=0 items=2 ppid=10693 pid=10694 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"md5sum\" exe=\"/usr/bin/md5sum\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.094:7027): arch=c000003e syscall=59 success=yes exit=0 a0=5b2934f3d940 a1=5b2934f3d9c0 a2=5b2934f3bbd0 a3=8 items=2 ppid=10650 pid=10695 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cat\" exe=\"/usr/bin/cat\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.098:7028): arch=c000003e syscall=59 success=yes exit=0 a0=5b2934f3e0c0 a1=5b2934f3e240 a2=5b2934f3bbd0 a3=0 items=2 ppid=10696 pid=10697 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"md5sum\" exe=\"/usr/bin/md5sum\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.101:7029): arch=c000003e syscall=59 success=yes exit=0 a0=5b2934f3e6d0 a1=5b2934f26d70 a2=5b2934f3bbd0 a3=5b2934f26db0 items=2 ppid=10650 pid=10698 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cat\" exe=\"/usr/bin/cat\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.104:7030): arch=c000003e syscall=59 success=yes exit=0 a0=5b2934f3b1c0 a1=5b2934f3e240 a2=5b2934f3eb00 a3=8 items=2 ppid=10650 pid=10699 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.119:7031): arch=c000003e syscall=59 success=yes exit=0 a0=5b2934f3e290 a1=5b2934f38af0 a2=5b2934f44b60 a3=8 items=1 ppid=10650 pid=10700 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"snapctl\" exe=\"/usr/lib/snapd/snapctl\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.131:7032): arch=c000003e syscall=59 success=yes exit=0 a0=5b2934f41470 a1=5b2934f41a70 a2=5b2934f44b60 a3=1b6 items=1 ppid=10650 pid=10706 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"snapctl\" exe=\"/usr/lib/snapd/snapctl\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.141:7033): arch=c000003e syscall=59 success=yes exit=0 a0=5b2934f53510 a1=5b2934f44c70 a2=5b2934f52c20 a3=5b2934f44cc0 items=2 ppid=10650 pid=10711 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"realpath\" exe=\"/usr/bin/realpath\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.146:7034): arch=c000003e syscall=59 success=yes exit=0 a0=5b2934f53600 a1=5b2934f44c20 a2=5b2934f52c20 a3=5b2934f44cc0 items=2 ppid=10650 pid=10712 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"realpath\" exe=\"/usr/bin/realpath\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.151:7035): arch=c000003e syscall=59 success=yes exit=0 a0=5b2934f547d0 a1=5b2934f34cd0 a2=5b2934f5bca0 a3=8 items=2 ppid=10650 pid=10713 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"ln\" exe=\"/usr/bin/ln\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.156:7036): arch=c000003e syscall=59 success=yes exit=0 a0=5b2934f5cef0 a1=5b2934f50160 a2=5b2934f5d230 a3=8 items=2 ppid=10650 pid=10714 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"rm\" exe=\"/usr/bin/rm\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.160:7037): arch=c000003e syscall=59 success=yes exit=0 a0=5b2934f5c620 a1=5b2934f5ccb0 a2=5b2934f5d230 a3=8 items=2 ppid=10650 pid=10715 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"ln\" exe=\"/usr/bin/ln\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.171:7039): arch=c000003e syscall=59 success=yes exit=0 a0=637c5ed9c738 a1=637c5ed9c798 a2=637c7704ad98 a3=734e4a0150c0 items=2 ppid=1753 pid=10650 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"firefox\" exe=\"/snap/firefox/4848/usr/lib/firefox/firefox\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.206:7040): arch=c000003e syscall=59 success=no exit=-2 a0=7167bd1ff0ad a1=7167ac001190 a2=7167ac004010 a3=0 items=1 ppid=2086 pid=10723 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"pool-/usr/libex\" exe=\"/usr/libexec/xdg-desktop-portal\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.206:7044): arch=c000003e syscall=59 success=yes exit=0 a0=7167bd1ff0be a1=7167ac001190 a2=7167ac004010 a3=0 items=2 ppid=2086 pid=10723 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"snap\" exe=\"/usr/bin/snap\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.218:7045): arch=c000003e syscall=59 success=yes exit=0 a0=c000365740 a1=c00049c090 a2=c0000a3d40 a3=c0004a0310 items=2 ppid=2086 pid=10723 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"snap\" exe=\"/snap/snapd/23771/usr/bin/snap\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.233:7046): arch=c000003e syscall=59 success=yes exit=0 a0=c0005af370 a1=c0004cbd60 a2=c000602d00 a3=8 items=2 ppid=10723 pid=10735 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"getent\" exe=\"/usr/bin/getent\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.235:7047): arch=c000003e syscall=59 success=yes exit=0 a0=c0005af3d0 a1=c0004cbe40 a2=c000603040 a3=8 items=2 ppid=10723 pid=10737 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"getent\" exe=\"/usr/bin/getent\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.239:7048): arch=c000003e syscall=59 success=yes exit=0 a0=c00011de10 a1=c000044340 a2=c000102d00 a3=8 items=2 ppid=10723 pid=10738 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"getent\" exe=\"/usr/bin/getent\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.242:7049): arch=c000003e syscall=59 success=yes exit=0 a0=c00011de70 a1=c000044440 a2=c0001031e0 a3=8 items=2 ppid=10723 pid=10739 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"getent\" exe=\"/usr/bin/getent\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.291:7050): arch=c000003e syscall=59 success=yes exit=0 a0=7615a58938ef a1=7fff28aa4d40 a2=7615a7b3bc00 a3=7615a7d999d8 items=1 ppid=10650 pid=10740 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"snapctl\" exe=\"/usr/lib/snapd/snapctl\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.316:7051): arch=c000003e syscall=59 success=yes exit=0 a0=7615a58938ef a1=7fff28aa4d50 a2=7615a7b3bc00 a3=7615a7d999d8 items=1 ppid=10650 pid=10746 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"snapctl\" exe=\"/usr/lib/snapd/snapctl\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.394:7052): arch=c000003e syscall=59 success=yes exit=0 a0=76159b12d970 a1=7fff28aa53e0 a2=7615a7b3bc00 a3=8 items=2 ppid=10650 pid=10753 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"glxtest\" exe=\"/snap/firefox/4848/usr/lib/firefox/glxtest\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.760:7053): arch=c000003e syscall=59 success=yes exit=0 a0=76158d1129d0 a1=76158d10ea80 a2=76158d16e400 a3=0 items=2 ppid=10650 pid=10805 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"firefox\" exe=\"/snap/firefox/4848/usr/lib/firefox/firefox\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:14 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375534.831:7057): arch=c000003e syscall=59 success=yes exit=0 a0=5a75935670c0 a1=5a75934652c0 a2=5a7593582010 a3=7fff99e5c9c0 items=2 ppid=1 pid=10807 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm=\"systemd-timedat\" exe=\"/usr/lib/systemd/systemd-timedated\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.035:7061): arch=c000003e syscall=59 success=yes exit=0 a0=761588696700 a1=76159bc214c0 a2=7615888e3c00 a3=0 items=2 ppid=10650 pid=10824 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"firefox\" exe=\"/snap/firefox/4848/usr/lib/firefox/firefox\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.223:7062): arch=c000003e syscall=59 success=no exit=-2 a0=7fff28aa1cad a1=7fff28aa21b0 a2=76159bcb4200 a3=7615a7d999d8 items=1 ppid=10650 pid=10859 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"firefox\" exe=\"/snap/firefox/4848/usr/lib/firefox/firefox\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.223:7069): arch=c000003e syscall=59 success=yes exit=0 a0=7fff28aa1cc0 a1=7fff28aa21b0 a2=76159bcb4200 a3=7615a7d999d8 items=3 ppid=10650 pid=10859 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"xdg-settings\" exe=\"/usr/bin/bash\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.231:7070): arch=c000003e syscall=59 success=yes exit=0 a0=5c45adf41ab0 a1=5c45adf37400 a2=5c45adf45b00 a3=768ad440fcf0 items=2 ppid=10859 pid=10860 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"dbus-send\" exe=\"/usr/bin/dbus-send\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.231:7071): arch=c000003e syscall=59 success=yes exit=0 a0=5c45adf44d90 a1=5c45adf37ca0 a2=5c45adf40780 a3=10 items=2 ppid=10859 pid=10861 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.238:7072): arch=c000003e syscall=59 success=yes exit=0 a0=c000038330 a1=c000282570 a2=c0002896c0 a3=8 items=3 ppid=7794 pid=10862 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"xdg-settings\" exe=\"/usr/bin/dash\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.242:7073): arch=c000003e syscall=59 success=yes exit=0 a0=61f3c6c2aa38 a1=61f39d2e5748 a2=61f3c6c2a898 a3=8 items=3 ppid=10862 pid=10863 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"which\" exe=\"/usr/bin/dash\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.244:7074): arch=c000003e syscall=59 success=yes exit=0 a0=61f3c6c46a28 a1=61f3c6c3d5f8 a2=61f3c6c46888 a3=61f3c6c32ac0 items=2 ppid=10864 pid=10865 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"basename\" exe=\"/usr/bin/basename\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.247:7075): arch=c000003e syscall=59 success=yes exit=0 a0=61f3c6c48418 a1=61f3c6c46918 a2=61f3c6c48278 a3=2 items=2 ppid=10866 pid=10867 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.247:7076): arch=c000003e syscall=59 success=yes exit=0 a0=61f3c6c46a98 a1=61f3c6c468a8 a2=61f3c6c468d0 a3=3 items=2 ppid=10866 pid=10868 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.250:7077): arch=c000003e syscall=59 success=yes exit=0 a0=61f3c6c46a48 a1=61f3c6c46890 a2=61f3c6c468a8 a3=2 items=3 ppid=10864 pid=10870 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"which\" exe=\"/usr/bin/dash\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.251:7078): arch=c000003e syscall=59 success=yes exit=0 a0=61f3c6c46a50 a1=61f3c6c46890 a2=61f3c6c468b0 a3=8 items=2 ppid=10864 pid=10871 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"readlink\" exe=\"/usr/bin/readlink\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.253:7079): arch=c000003e syscall=59 success=yes exit=0 a0=61f3c6c46a28 a1=61f3c6c3d640 a2=61f3c6c46888 a3=8 items=3 ppid=10872 pid=10873 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"xdg-mime\" exe=\"/usr/bin/dash\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.255:7080): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182988 a1=5e7c5b1907b0 a2=5e7c5b1827e8 a3=8 items=3 ppid=10873 pid=10874 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"which\" exe=\"/usr/bin/dash\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.257:7081): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b182908 a2=5e7c5b1829f8 a3=5e7c5b197b80 items=2 ppid=10875 pid=10877 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.260:7082): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b182908 a2=5e7c5b1829f8 a3=5e7c5b197b80 items=2 ppid=10878 pid=10880 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.262:7083): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b182908 a2=5e7c5b1829f8 a3=5e7c5b197b80 items=2 ppid=10881 pid=10883 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.265:7084): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b182908 a2=5e7c5b1829f8 a3=5e7c5b197b80 items=2 ppid=10884 pid=10886 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.267:7085): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b1828f8 a2=5e7c5b1829f8 a3=5e7c5b197b80 items=2 ppid=10887 pid=10889 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.269:7086): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b1828f8 a2=5e7c5b1829f8 a3=5e7c5b197b80 items=2 ppid=10890 pid=10892 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.271:7087): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b182970 a2=5e7c5b1829f8 a3=5e7c5b197b80 items=2 ppid=10893 pid=10895 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.273:7088): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b182970 a2=5e7c5b1829f8 a3=5e7c5b197b80 items=2 ppid=10896 pid=10898 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.276:7089): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b182968 a2=5e7c5b1829f8 a3=5e7c5b197b80 items=2 ppid=10899 pid=10901 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.279:7090): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b182968 a2=5e7c5b1829f8 a3=5e7c5b197b80 items=2 ppid=10902 pid=10904 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.281:7091): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b182968 a2=5e7c5b1829f8 a3=5e7c5b197b80 items=2 ppid=10905 pid=10907 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.283:7092): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b182968 a2=5e7c5b1829f8 a3=5e7c5b197b80 items=2 ppid=10908 pid=10910 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.285:7093): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b182960 a2=5e7c5b1829f8 a3=5e7c5b197b80 items=2 ppid=10911 pid=10913 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.287:7094): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b182960 a2=5e7c5b1829f8 a3=5e7c5b197b80 items=2 ppid=10914 pid=10916 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.289:7095): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b197ed8 a1=5e7c5b189fd8 a2=5e7c5b197d38 a3=2 items=2 ppid=10917 pid=10918 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"awk\" exe=\"/usr/bin/mawk\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.289:7096): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b182980 a2=5e7c5b1829f8 a3=2 items=2 ppid=10917 pid=10919 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.292:7097): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b189f88 a1=5e7c5b182a28 a2=5e7c5b182a40 a3=0 items=2 ppid=10920 pid=10921 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"basename\" exe=\"/usr/bin/basename\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.295:7098): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b182970 a2=5e7c5b1829f8 a3=5e7c5b197ba0 items=2 ppid=10922 pid=10924 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.297:7099): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b182970 a2=5e7c5b1829f8 a3=5e7c5b197ba0 items=2 ppid=10925 pid=10927 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.300:7100): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182988 a1=5e7c5b1907e8 a2=5e7c5b1827e8 a3=2 items=2 ppid=10928 pid=10930 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"sed\" exe=\"/usr/bin/sed\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.302:7101): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b182920 a2=5e7c5b1829f8 a3=1b6 items=2 ppid=10931 pid=10932 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.303:7102): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b1828b0 a2=5e7c5b1829f8 a3=2 items=2 ppid=10931 pid=10934 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.303:7103): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b197d48 a1=5e7c5b182880 a2=5e7c5b197ba8 a3=2 items=2 ppid=10931 pid=10933 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.303:7104): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b1828b0 a2=5e7c5b1829f8 a3=2 items=2 ppid=10931 pid=10935 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.306:7105): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b182910 a2=5e7c5b1829f8 a3=1b6 items=2 ppid=10936 pid=10937 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.306:7106): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b197d48 a1=5e7c5b182880 a2=5e7c5b197ba8 a3=2 items=2 ppid=10936 pid=10938 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.306:7107): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b1828b0 a2=5e7c5b1829f8 a3=2 items=2 ppid=10936 pid=10939 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.306:7108): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b1828b0 a2=5e7c5b1829f8 a3=2 items=2 ppid=10936 pid=10940 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.309:7109): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b182910 a2=5e7c5b1829f8 a3=1b6 items=2 ppid=10941 pid=10942 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.309:7110): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b197d48 a1=5e7c5b182880 a2=5e7c5b197ba8 a3=2 items=2 ppid=10941 pid=10943 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.310:7111): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b1828b0 a2=5e7c5b1829f8 a3=2 items=2 ppid=10941 pid=10945 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.310:7112): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b1828b0 a2=5e7c5b1829f8 a3=2 items=2 ppid=10941 pid=10944 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.313:7113): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b182900 a2=5e7c5b1829f8 a3=1b6 items=2 ppid=10946 pid=10947 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.313:7114): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b197d48 a1=5e7c5b182880 a2=5e7c5b197ba8 a3=2 items=2 ppid=10946 pid=10948 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.313:7115): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b1828b0 a2=5e7c5b1829f8 a3=2 items=2 ppid=10946 pid=10949 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.313:7116): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b1828b0 a2=5e7c5b1829f8 a3=2 items=2 ppid=10946 pid=10950 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.316:7117): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b182910 a2=5e7c5b1829f8 a3=1b6 items=2 ppid=10951 pid=10952 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.316:7118): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b197d48 a1=5e7c5b182880 a2=5e7c5b197ba8 a3=2 items=2 ppid=10951 pid=10953 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.316:7119): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b1828b0 a2=5e7c5b1829f8 a3=2 items=2 ppid=10951 pid=10955 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.316:7120): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b1828b0 a2=5e7c5b1829f8 a3=2 items=2 ppid=10951 pid=10954 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.319:7121): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b182900 a2=5e7c5b1829f8 a3=1b6 items=2 ppid=10956 pid=10957 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.320:7122): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b197d48 a1=5e7c5b182880 a2=5e7c5b197ba8 a3=2 items=2 ppid=10956 pid=10958 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.320:7123): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b1828b0 a2=5e7c5b1829f8 a3=2 items=2 ppid=10956 pid=10959 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.320:7124): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b1828b0 a2=5e7c5b1829f8 a3=2 items=2 ppid=10956 pid=10960 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.323:7125): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b182900 a2=5e7c5b1829f8 a3=1b6 items=2 ppid=10961 pid=10962 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.323:7126): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b197d48 a1=5e7c5b182880 a2=5e7c5b197ba8 a3=2 items=2 ppid=10961 pid=10963 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.324:7127): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b1828b0 a2=5e7c5b1829f8 a3=2 items=2 ppid=10961 pid=10964 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.324:7128): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b1828b0 a2=5e7c5b1829f8 a3=2 items=2 ppid=10961 pid=10965 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.327:7129): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b1828f0 a2=5e7c5b1829f8 a3=1b6 items=2 ppid=10966 pid=10967 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.327:7130): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b197d48 a1=5e7c5b182880 a2=5e7c5b197ba8 a3=2 items=2 ppid=10966 pid=10968 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.327:7131): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b1828b0 a2=5e7c5b1829f8 a3=2 items=2 ppid=10966 pid=10969 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.327:7132): arch=c000003e syscall=59 success=yes exit=0 a0=5e7c5b182b98 a1=5e7c5b1828b0 a2=5e7c5b1829f8 a3=2 items=2 ppid=10966 pid=10970 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.509:7133): arch=c000003e syscall=59 success=yes exit=0 a0=76157eb32850 a1=76157ec33d00 a2=761587a8ab00 a3=1999999999999999 items=2 ppid=10650 pid=10993 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"firefox\" exe=\"/snap/firefox/4848/usr/lib/firefox/firefox\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.818:7134): arch=c000003e syscall=59 success=no exit=-2 a0=7fff28aa36cd a1=7fff28aa3bd0 a2=76159bcb4200 a3=7615a7d999d8 items=1 ppid=10650 pid=11041 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"firefox\" exe=\"/snap/firefox/4848/usr/lib/firefox/firefox\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.818:7141): arch=c000003e syscall=59 success=yes exit=0 a0=7fff28aa36e0 a1=7fff28aa3bd0 a2=76159bcb4200 a3=7615a7d999d8 items=3 ppid=10650 pid=11041 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"xdg-settings\" exe=\"/usr/bin/bash\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.827:7142): arch=c000003e syscall=59 success=yes exit=0 a0=5a10980e8ab0 a1=5a10980de400 a2=5a10980ecb00 a3=7e53ecb23cf0 items=2 ppid=11041 pid=11042 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"dbus-send\" exe=\"/usr/bin/dbus-send\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.827:7143): arch=c000003e syscall=59 success=yes exit=0 a0=5a10980ebd90 a1=5a10980deca0 a2=5a10980e7780 a3=10 items=2 ppid=11041 pid=11043 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.833:7144): arch=c000003e syscall=59 success=yes exit=0 a0=c000038678 a1=c000282e70 a2=c000289a00 a3=8 items=3 ppid=7794 pid=11044 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"xdg-settings\" exe=\"/usr/bin/dash\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.835:7145): arch=c000003e syscall=59 success=yes exit=0 a0=5b3a4a2b4a38 a1=5b3a3093e748 a2=5b3a4a2b4898 a3=8 items=3 ppid=11044 pid=11045 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"which\" exe=\"/usr/bin/dash\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.837:7146): arch=c000003e syscall=59 success=yes exit=0 a0=5b3a4a2d0a28 a1=5b3a4a2c75f8 a2=5b3a4a2d0888 a3=5b3a4a2bcac0 items=2 ppid=11046 pid=11047 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"basename\" exe=\"/usr/bin/basename\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.839:7147): arch=c000003e syscall=59 success=yes exit=0 a0=5b3a4a2d2418 a1=5b3a4a2d0918 a2=5b3a4a2d2278 a3=2 items=2 ppid=11048 pid=11049 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.840:7148): arch=c000003e syscall=59 success=yes exit=0 a0=5b3a4a2d0a98 a1=5b3a4a2d08a8 a2=5b3a4a2d08d0 a3=3 items=2 ppid=11048 pid=11050 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.842:7149): arch=c000003e syscall=59 success=yes exit=0 a0=5b3a4a2d0a48 a1=5b3a4a2d0890 a2=5b3a4a2d08a8 a3=2 items=3 ppid=11046 pid=11052 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"which\" exe=\"/usr/bin/dash\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.843:7150): arch=c000003e syscall=59 success=yes exit=0 a0=5b3a4a2d0a50 a1=5b3a4a2d0890 a2=5b3a4a2d08b0 a3=8 items=2 ppid=11046 pid=11053 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"readlink\" exe=\"/usr/bin/readlink\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.845:7151): arch=c000003e syscall=59 success=yes exit=0 a0=5b3a4a2d0a28 a1=5b3a4a2c7640 a2=5b3a4a2d0888 a3=8 items=3 ppid=11054 pid=11055 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"xdg-mime\" exe=\"/usr/bin/dash\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.847:7152): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815988 a1=59182b8237b0 a2=59182b8157e8 a3=8 items=3 ppid=11055 pid=11056 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"which\" exe=\"/usr/bin/dash\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.849:7153): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b815908 a2=59182b8159f8 a3=59182b82ab80 items=2 ppid=11057 pid=11059 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.851:7154): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b815908 a2=59182b8159f8 a3=59182b82ab80 items=2 ppid=11060 pid=11062 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.853:7155): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b815908 a2=59182b8159f8 a3=59182b82ab80 items=2 ppid=11063 pid=11065 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.855:7156): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b815908 a2=59182b8159f8 a3=59182b82ab80 items=2 ppid=11066 pid=11068 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.858:7157): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b8158f8 a2=59182b8159f8 a3=59182b82ab80 items=2 ppid=11069 pid=11071 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.860:7158): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b8158f8 a2=59182b8159f8 a3=59182b82ab80 items=2 ppid=11072 pid=11074 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.863:7159): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b815970 a2=59182b8159f8 a3=59182b82ab80 items=2 ppid=11075 pid=11077 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.865:7160): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b815970 a2=59182b8159f8 a3=59182b82ab80 items=2 ppid=11078 pid=11080 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.868:7161): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b815968 a2=59182b8159f8 a3=59182b82ab80 items=2 ppid=11082 pid=11084 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.870:7162): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b815968 a2=59182b8159f8 a3=59182b82ab80 items=2 ppid=11085 pid=11087 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.872:7163): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b815968 a2=59182b8159f8 a3=59182b82ab80 items=2 ppid=11088 pid=11090 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.875:7164): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b815968 a2=59182b8159f8 a3=59182b82ab80 items=2 ppid=11091 pid=11093 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.877:7165): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b815960 a2=59182b8159f8 a3=59182b82ab80 items=2 ppid=11094 pid=11096 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.879:7166): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b815960 a2=59182b8159f8 a3=59182b82ab80 items=2 ppid=11097 pid=11099 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.881:7167): arch=c000003e syscall=59 success=yes exit=0 a0=59182b82aed8 a1=59182b81cfd8 a2=59182b82ad38 a3=2 items=2 ppid=11100 pid=11101 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"awk\" exe=\"/usr/bin/mawk\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.881:7168): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b815980 a2=59182b8159f8 a3=2 items=2 ppid=11100 pid=11102 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.883:7169): arch=c000003e syscall=59 success=yes exit=0 a0=59182b81cf88 a1=59182b815a28 a2=59182b815a40 a3=0 items=2 ppid=11103 pid=11104 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"basename\" exe=\"/usr/bin/basename\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.886:7170): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b815970 a2=59182b8159f8 a3=59182b82aba0 items=2 ppid=11105 pid=11107 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.888:7171): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b815970 a2=59182b8159f8 a3=59182b82aba0 items=2 ppid=11108 pid=11110 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.891:7172): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815988 a1=59182b8237e8 a2=59182b8157e8 a3=2 items=2 ppid=11111 pid=11113 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"sed\" exe=\"/usr/bin/sed\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.893:7173): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b815920 a2=59182b8159f8 a3=1b6 items=2 ppid=11114 pid=11115 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.893:7174): arch=c000003e syscall=59 success=yes exit=0 a0=59182b82ad48 a1=59182b815880 a2=59182b82aba8 a3=2 items=2 ppid=11114 pid=11116 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.894:7175): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b8158b0 a2=59182b8159f8 a3=2 items=2 ppid=11114 pid=11117 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.894:7176): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b8158b0 a2=59182b8159f8 a3=2 items=2 ppid=11114 pid=11118 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.896:7177): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b815910 a2=59182b8159f8 a3=1b6 items=2 ppid=11119 pid=11120 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.896:7179): arch=c000003e syscall=59 success=yes exit=0 a0=59182b82ad48 a1=59182b815880 a2=59182b82aba8 a3=2 items=2 ppid=11119 pid=11121 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.897:7178): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b8158b0 a2=59182b8159f8 a3=2 items=2 ppid=11119 pid=11122 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.897:7180): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b8158b0 a2=59182b8159f8 a3=2 items=2 ppid=11119 pid=11123 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.899:7181): arch=c000003e syscall=59 success=yes exit=0 a0=59182b82ad48 a1=59182b815880 a2=59182b82aba8 a3=2 items=2 ppid=11124 pid=11126 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.899:7182): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b815910 a2=59182b8159f8 a3=1b6 items=2 ppid=11124 pid=11125 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.900:7183): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b8158b0 a2=59182b8159f8 a3=2 items=2 ppid=11124 pid=11127 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.900:7184): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b8158b0 a2=59182b8159f8 a3=2 items=2 ppid=11124 pid=11128 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.903:7185): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b815900 a2=59182b8159f8 a3=1b6 items=2 ppid=11129 pid=11130 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.903:7186): arch=c000003e syscall=59 success=yes exit=0 a0=59182b82ad48 a1=59182b815880 a2=59182b82aba8 a3=2 items=2 ppid=11129 pid=11131 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.903:7187): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b8158b0 a2=59182b8159f8 a3=2 items=2 ppid=11129 pid=11132 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.904:7188): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b8158b0 a2=59182b8159f8 a3=2 items=2 ppid=11129 pid=11133 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.907:7189): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b815910 a2=59182b8159f8 a3=1b6 items=2 ppid=11134 pid=11135 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.907:7190): arch=c000003e syscall=59 success=yes exit=0 a0=59182b82ad48 a1=59182b815880 a2=59182b82aba8 a3=2 items=2 ppid=11134 pid=11136 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.907:7191): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b8158b0 a2=59182b8159f8 a3=2 items=2 ppid=11134 pid=11137 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.907:7192): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b8158b0 a2=59182b8159f8 a3=2 items=2 ppid=11134 pid=11138 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.910:7193): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b815900 a2=59182b8159f8 a3=1b6 items=2 ppid=11139 pid=11140 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.910:7194): arch=c000003e syscall=59 success=yes exit=0 a0=59182b82ad48 a1=59182b815880 a2=59182b82aba8 a3=2 items=2 ppid=11139 pid=11141 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.910:7195): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b8158b0 a2=59182b8159f8 a3=2 items=2 ppid=11139 pid=11142 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.912:7196): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b8158b0 a2=59182b8159f8 a3=2 items=2 ppid=11139 pid=11143 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.914:7197): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b815900 a2=59182b8159f8 a3=1b6 items=2 ppid=11144 pid=11145 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.914:7198): arch=c000003e syscall=59 success=yes exit=0 a0=59182b82ad48 a1=59182b815880 a2=59182b82aba8 a3=2 items=2 ppid=11144 pid=11146 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.914:7199): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b8158b0 a2=59182b8159f8 a3=2 items=2 ppid=11144 pid=11147 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.914:7200): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b8158b0 a2=59182b8159f8 a3=2 items=2 ppid=11144 pid=11148 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.917:7201): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b8158f0 a2=59182b8159f8 a3=1b6 items=2 ppid=11149 pid=11150 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.917:7202): arch=c000003e syscall=59 success=yes exit=0 a0=59182b82ad48 a1=59182b815880 a2=59182b82aba8 a3=2 items=2 ppid=11149 pid=11151 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.917:7203): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b8158b0 a2=59182b8159f8 a3=2 items=2 ppid=11149 pid=11152 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:15 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375535.917:7204): arch=c000003e syscall=59 success=yes exit=0 a0=59182b815b98 a1=59182b8158b0 a2=59182b8159f8 a3=2 items=2 ppid=11149 pid=11153 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:16 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375536.000:7205): arch=c000003e syscall=59 success=yes exit=0 a0=76157a605c70 a1=76157a9b71f0 a2=76157a9f5700 a3=1999999999999999 items=2 ppid=10650 pid=11160 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"firefox\" exe=\"/snap/firefox/4848/usr/lib/firefox/firefox\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:16 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375536.141:7206): arch=c000003e syscall=59 success=yes exit=0 a0=76157b813280 a1=76157cb744c0 a2=76157a9f6b00 a3=1999999999999999 items=2 ppid=10650 pid=11167 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"firefox\" exe=\"/snap/firefox/4848/usr/lib/firefox/firefox\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:16 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375536.157:7207): arch=c000003e syscall=59 success=yes exit=0 a0=76157b813fd0 a1=76157cb744c0 a2=76157a9f6b00 a3=1999999999999999 items=2 ppid=10650 pid=11170 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"firefox\" exe=\"/snap/firefox/4848/usr/lib/firefox/firefox\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:16 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375536.188:7208): arch=c000003e syscall=59 success=yes exit=0 a0=76157b87f9a0 a1=76157cb747c0 a2=76157edea300 a3=0 items=2 ppid=10650 pid=11178 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"firefox\" exe=\"/snap/firefox/4848/usr/lib/firefox/firefox\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:17 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375537.698:7209): arch=c000003e syscall=59 success=yes exit=0 a0=76157bec5ac0 a1=76157b19da00 a2=76157b6b4600 a3=1999999999999999 items=2 ppid=10650 pid=11235 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"firefox\" exe=\"/snap/firefox/4848/usr/lib/firefox/firefox\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.336:7210): arch=c000003e syscall=59 success=no exit=-2 a0=7fff28aa12bd a1=7fff28aa17c0 a2=76159bcb4200 a3=7615a7d999d8 items=1 ppid=10650 pid=11258 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"firefox\" exe=\"/snap/firefox/4848/usr/lib/firefox/firefox\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.336:7217): arch=c000003e syscall=59 success=yes exit=0 a0=7fff28aa12d0 a1=7fff28aa17c0 a2=76159bcb4200 a3=7615a7d999d8 items=3 ppid=10650 pid=11258 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"xdg-settings\" exe=\"/usr/bin/bash\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.345:7218): arch=c000003e syscall=59 success=yes exit=0 a0=59005a5aeab0 a1=59005a5a4400 a2=59005a5b2b00 a3=7ba1d12b3cf0 items=2 ppid=11258 pid=11259 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"dbus-send\" exe=\"/usr/bin/dbus-send\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.345:7219): arch=c000003e syscall=59 success=yes exit=0 a0=59005a5b1d90 a1=59005a5a4ca0 a2=59005a5ad780 a3=10 items=2 ppid=11258 pid=11260 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.351:7220): arch=c000003e syscall=59 success=yes exit=0 a0=c0000389c0 a1=c000283770 a2=c000289ba0 a3=8 items=3 ppid=7794 pid=11261 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"xdg-settings\" exe=\"/usr/bin/dash\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.354:7221): arch=c000003e syscall=59 success=yes exit=0 a0=567f875e9a38 a1=567f4b60a748 a2=567f875e9898 a3=8 items=3 ppid=11261 pid=11262 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"which\" exe=\"/usr/bin/dash\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.356:7222): arch=c000003e syscall=59 success=yes exit=0 a0=567f87605a28 a1=567f875fc5f8 a2=567f87605888 a3=567f875f1ac0 items=2 ppid=11263 pid=11264 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"basename\" exe=\"/usr/bin/basename\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.358:7223): arch=c000003e syscall=59 success=yes exit=0 a0=567f87607418 a1=567f87605918 a2=567f87607278 a3=2 items=2 ppid=11265 pid=11266 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.359:7224): arch=c000003e syscall=59 success=yes exit=0 a0=567f87605a98 a1=567f876058a8 a2=567f876058d0 a3=3 items=2 ppid=11265 pid=11267 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.361:7225): arch=c000003e syscall=59 success=yes exit=0 a0=567f87605a48 a1=567f87605890 a2=567f876058a8 a3=2 items=3 ppid=11263 pid=11269 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"which\" exe=\"/usr/bin/dash\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.362:7226): arch=c000003e syscall=59 success=yes exit=0 a0=567f87605a50 a1=567f87605890 a2=567f876058b0 a3=8 items=2 ppid=11263 pid=11270 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"readlink\" exe=\"/usr/bin/readlink\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.364:7227): arch=c000003e syscall=59 success=yes exit=0 a0=567f87605a28 a1=567f875fc640 a2=567f87605888 a3=8 items=3 ppid=11271 pid=11272 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"xdg-mime\" exe=\"/usr/bin/dash\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.366:7228): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5988 a1=5c8f25db37b0 a2=5c8f25da57e8 a3=8 items=3 ppid=11272 pid=11273 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"which\" exe=\"/usr/bin/dash\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.368:7229): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da5908 a2=5c8f25da59f8 a3=5c8f25dbab80 items=2 ppid=11274 pid=11276 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.370:7230): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da5908 a2=5c8f25da59f8 a3=5c8f25dbab80 items=2 ppid=11277 pid=11279 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.372:7231): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da5908 a2=5c8f25da59f8 a3=5c8f25dbab80 items=2 ppid=11280 pid=11282 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.375:7232): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da5908 a2=5c8f25da59f8 a3=5c8f25dbab80 items=2 ppid=11283 pid=11285 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.377:7233): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da58f8 a2=5c8f25da59f8 a3=5c8f25dbab80 items=2 ppid=11286 pid=11288 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.379:7234): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da58f8 a2=5c8f25da59f8 a3=5c8f25dbab80 items=2 ppid=11289 pid=11291 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.381:7235): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da5970 a2=5c8f25da59f8 a3=5c8f25dbab80 items=2 ppid=11292 pid=11294 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.384:7236): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da5970 a2=5c8f25da59f8 a3=5c8f25dbab80 items=2 ppid=11295 pid=11297 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.386:7237): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da5968 a2=5c8f25da59f8 a3=5c8f25dbab80 items=2 ppid=11298 pid=11300 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.388:7238): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da5968 a2=5c8f25da59f8 a3=5c8f25dbab80 items=2 ppid=11301 pid=11303 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.390:7239): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da5968 a2=5c8f25da59f8 a3=5c8f25dbab80 items=2 ppid=11304 pid=11306 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.393:7240): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da5968 a2=5c8f25da59f8 a3=5c8f25dbab80 items=2 ppid=11307 pid=11309 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.395:7241): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da5960 a2=5c8f25da59f8 a3=5c8f25dbab80 items=2 ppid=11310 pid=11312 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.397:7242): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da5960 a2=5c8f25da59f8 a3=5c8f25dbab80 items=2 ppid=11313 pid=11315 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.399:7243): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25dbaed8 a1=5c8f25dacfd8 a2=5c8f25dbad38 a3=2 items=2 ppid=11316 pid=11317 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"awk\" exe=\"/usr/bin/mawk\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.399:7244): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da5980 a2=5c8f25da59f8 a3=2 items=2 ppid=11316 pid=11318 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.402:7245): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25dacf88 a1=5c8f25da5a28 a2=5c8f25da5a40 a3=0 items=2 ppid=11319 pid=11320 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"basename\" exe=\"/usr/bin/basename\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.405:7246): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da5970 a2=5c8f25da59f8 a3=5c8f25dbaba0 items=2 ppid=11321 pid=11323 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.407:7247): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da5970 a2=5c8f25da59f8 a3=5c8f25dbaba0 items=2 ppid=11324 pid=11326 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"tr\" exe=\"/usr/bin/tr\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.409:7248): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5988 a1=5c8f25db37e8 a2=5c8f25da57e8 a3=2 items=2 ppid=11327 pid=11329 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"sed\" exe=\"/usr/bin/sed\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.412:7249): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da5920 a2=5c8f25da59f8 a3=1b6 items=2 ppid=11330 pid=11331 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.412:7250): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25dbad48 a1=5c8f25da5880 a2=5c8f25dbaba8 a3=2 items=2 ppid=11330 pid=11332 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.413:7251): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da58b0 a2=5c8f25da59f8 a3=2 items=2 ppid=11330 pid=11333 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.413:7252): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da58b0 a2=5c8f25da59f8 a3=2 items=2 ppid=11330 pid=11334 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.415:7253): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da5910 a2=5c8f25da59f8 a3=1b6 items=2 ppid=11335 pid=11336 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.415:7254): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25dbad48 a1=5c8f25da5880 a2=5c8f25dbaba8 a3=2 items=2 ppid=11335 pid=11337 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.415:7255): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da58b0 a2=5c8f25da59f8 a3=2 items=2 ppid=11335 pid=11338 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.415:7256): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da58b0 a2=5c8f25da59f8 a3=2 items=2 ppid=11335 pid=11339 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.419:7257): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da5910 a2=5c8f25da59f8 a3=1b6 items=2 ppid=11340 pid=11341 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.419:7258): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da58b0 a2=5c8f25da59f8 a3=2 items=2 ppid=11340 pid=11344 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.419:7259): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25dbad48 a1=5c8f25da5880 a2=5c8f25dbaba8 a3=2 items=2 ppid=11340 pid=11342 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.419:7260): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da58b0 a2=5c8f25da59f8 a3=2 items=2 ppid=11340 pid=11343 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.421:7261): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da5900 a2=5c8f25da59f8 a3=1b6 items=2 ppid=11345 pid=11346 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.421:7262): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25dbad48 a1=5c8f25da5880 a2=5c8f25dbaba8 a3=2 items=2 ppid=11345 pid=11347 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.422:7263): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da58b0 a2=5c8f25da59f8 a3=2 items=2 ppid=11345 pid=11348 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.422:7264): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da58b0 a2=5c8f25da59f8 a3=2 items=2 ppid=11345 pid=11349 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.424:7265): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da5910 a2=5c8f25da59f8 a3=1b6 items=2 ppid=11350 pid=11351 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.424:7266): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25dbad48 a1=5c8f25da5880 a2=5c8f25dbaba8 a3=2 items=2 ppid=11350 pid=11352 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.425:7267): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da58b0 a2=5c8f25da59f8 a3=2 items=2 ppid=11350 pid=11354 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.425:7268): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da58b0 a2=5c8f25da59f8 a3=2 items=2 ppid=11350 pid=11353 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.427:7269): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da5900 a2=5c8f25da59f8 a3=1b6 items=2 ppid=11355 pid=11356 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.427:7270): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25dbad48 a1=5c8f25da5880 a2=5c8f25dbaba8 a3=2 items=2 ppid=11355 pid=11357 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.427:7271): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da58b0 a2=5c8f25da59f8 a3=2 items=2 ppid=11355 pid=11358 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.427:7272): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da58b0 a2=5c8f25da59f8 a3=2 items=2 ppid=11355 pid=11359 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.430:7273): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da5900 a2=5c8f25da59f8 a3=1b6 items=2 ppid=11360 pid=11361 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.431:7274): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25dbad48 a1=5c8f25da5880 a2=5c8f25dbaba8 a3=2 items=2 ppid=11360 pid=11362 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.431:7275): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da58b0 a2=5c8f25da59f8 a3=2 items=2 ppid=11360 pid=11363 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.431:7276): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da58b0 a2=5c8f25da59f8 a3=2 items=2 ppid=11360 pid=11364 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.433:7277): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da58f0 a2=5c8f25da59f8 a3=1b6 items=2 ppid=11365 pid=11366 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"grep\" exe=\"/usr/bin/grep\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.434:7278): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25dbad48 a1=5c8f25da5880 a2=5c8f25dbaba8 a3=2 items=2 ppid=11365 pid=11367 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"head\" exe=\"/usr/bin/head\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.434:7279): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da58b0 a2=5c8f25da59f8 a3=2 items=2 ppid=11365 pid=11368 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:18 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375538.434:7280): arch=c000003e syscall=59 success=yes exit=0 a0=5c8f25da5b98 a1=5c8f25da58b0 a2=5c8f25da59f8 a3=2 items=2 ppid=11365 pid=11369 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"cut\" exe=\"/usr/bin/cut\" subj=unconfined key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:19 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375539.821:7281): arch=c000003e syscall=59 success=yes exit=0 a0=761580b98b80 a1=76157b5f7dc0 a2=76157b2d4700 a3=1999999999999999 items=2 ppid=10650 pid=11387 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"firefox\" exe=\"/snap/firefox/4848/usr/lib/firefox/firefox\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:20 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375540.787:7282): arch=c000003e syscall=59 success=yes exit=0 a0=7615796d8fa0 a1=76156df24600 a2=76156df22100 a3=1999999999999999 items=2 ppid=10650 pid=11430 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"firefox\" exe=\"/snap/firefox/4848/usr/lib/firefox/firefox\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:56 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375576.341:7287): arch=c000003e syscall=59 success=yes exit=0 a0=76157c381ac0 a1=76157c3381c0 a2=76157a62f100 a3=1999999999999999 items=2 ppid=10650 pid=11677 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"firefox\" exe=\"/snap/firefox/4848/usr/lib/firefox/firefox\" subj=snap.firefox.firefox key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:59 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375579.041:7288): arch=c000003e syscall=59 success=no exit=-2 a0=7ffc7f3ce870 a1=112c02c72670 a2=112c02bde000 a3=8 items=1 ppid=3121 pid=11704 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"code\" exe=\"/snap/code/185/usr/share/code/code\" subj=snap.code.code key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:12:59 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375579.041:7292): arch=c000003e syscall=59 success=yes exit=0 a0=7ffc7f3ce870 a1=112c02c72670 a2=112c02bde000 a3=8 items=2 ppid=3121 pid=11704 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=3 comm=\"git\" exe=\"/usr/bin/git\" subj=snap.code.code key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:13:00 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375580.774:7293): arch=c000003e syscall=59 success=yes exit=0 a0=615570d2a730 a1=615570da8f50 a2=615570d2e2d0 a3=8 items=2 ppid=4766 pid=11710 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=pts3 ses=3 comm=\"python3\" exe=\"/usr/bin/python3.10\" subj=snap.code.code key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:13:00 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375580.803:7294): arch=c000003e syscall=59 success=no exit=-2 a0=757dc8e180f0 a1=757dc8e0c4f0 a2=7ffe293e77f0 a3=67 items=1 ppid=11710 pid=11711 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=pts3 ses=3 comm=\"python3\" exe=\"/usr/bin/python3.10\" subj=snap.code.code key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:13:00 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375580.803:7298): arch=c000003e syscall=59 success=yes exit=0 a0=757dc8e0c470 a1=757dc8e0c4f0 a2=7ffe293e77f0 a3=1 items=2 ppid=11710 pid=11711 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=pts3 ses=3 comm=\"systemctl\" exe=\"/usr/bin/systemctl\" subj=snap.code.code key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:13:00 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375580.820:7299): arch=c000003e syscall=59 success=no exit=-2 a0=757dc8e18030 a1=757dc8e0c4f0 a2=7ffe293e77f0 a3=67 items=1 ppid=11710 pid=11712 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=pts3 ses=3 comm=\"python3\" exe=\"/usr/bin/python3.10\" subj=snap.code.code key=\"process_execution\""
+        ]
+    },
+    {
+        "timestamp": "Wed Mar 19 16:13:00 2025",
+        "data": [
+            "type=SYSCALL msg=audit(1742375580.820:7302): arch=c000003e syscall=59 success=yes exit=0 a0=757dc8e0c4b0 a1=757dc8e0c4f0 a2=7ffe293e77f0 a3=1 items=2 ppid=11710 pid=11712 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=pts3 ses=3 comm=\"ausearch\" exe=\"/usr/sbin/ausearch\" subj=snap.code.code key=\"process_execution\""
+        ]
+    }
+]
