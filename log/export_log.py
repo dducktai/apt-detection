@@ -22,7 +22,7 @@ def get_raw_logs(since=None, until=None, event_type=None):
         return None
 
 if __name__ == "__main__":
-    since_input = input("Nhập giá trị since (ví dụ: yesterday, today, this-week, this-month, this-year): ").strip()
+    since_input = input("Selecting 'since' value (yesterday, today, this-week, this-month, this-year or typing enter to collect all): ").strip()
     
     logs = get_raw_logs(since=since_input, event_type="SYSCALL")
     output_folder = "../log/text"

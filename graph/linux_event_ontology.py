@@ -47,7 +47,7 @@ def determine_speciality(node_type, attributes):
                     return "user_file"
             except ValueError:
                 pass  # Bỏ qua nếu uid không thể chuyển thành số
-        if "/bin/" in path or "/usr/bin/" in path:
+        if "/bin/" in path or "/usr/bin/" in path: 
             return "programs_file"
         if "/boot/" in path:
             return "boot_file"
