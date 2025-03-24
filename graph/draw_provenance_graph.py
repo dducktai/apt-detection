@@ -1,21 +1,35 @@
 import json
 import networkx as nx
 import matplotlib.pyplot as plt
+from linux_event_ontologyontology import load_audit_logs, parse_logs_to_ontology
 
-def load_ontology(file_path):
-    with open(file_path, 'r') as f:
-        return json.load(f)
-
-def draw_provenance_graph(ontology_data):
+def draw_provenance_graph(nodes, edges):
+    """ Vẽ đồ thị provenance từ ontology """
     G = nx.DiGraph()
     node_colors = []
-    color_map = {"process": "lightblue", "file": "lightgreen", "network": "lightcoral"}
     
-    for node in ontology_data["nodes"]:
-        G.add_node(node["name"], node_type=node["node_type"])
-        node_colors.append(color_map.get(node["node_type"], "gray"))
+    color_map = {
+        "process": "lightblue",
+        "file": "lightgreen",
+        "network": "lightcoral"
+    }
     
-    for edge in ontology_data["edges"]:
+    for node in nodes:
+        node_type = node["node_type"].lower()
+        if "process" in node_type:
+            color = color_map["process"]
+        elif "file" in node_type:
+            color = color_map["file"]
+        elif any(keyword in node_type for keyword in ["domain", "ip_address", "url", "session", "connection"]):
+            color = color_map["network"]
+        else:
+            color = "gray"
+        
+        if node["name"] not in G:
+            G.add_node(node["name"], node_type=node["node_type"])
+            node_colors.append(color)
+    
+    for edge in edges:
         G.add_edge(edge["subject"], edge["object"], operation=edge["operation"], timestamp=edge["timestamp"])
     
     pos = nx.spring_layout(G)
@@ -28,10 +42,11 @@ def draw_provenance_graph(ontology_data):
     plt.show()
 
 def main():
-    input_file = "../log/json/ontology_output.json"
-    ontology_data = load_ontology(input_file)
-    draw_provenance_graph(ontology_data)
-    print('Draw P-graph successfully')
+    input_file = "../log/json/filtered_audit_logs.json"
+    logs = load_audit_logs(input_file)
+    nodes, edges = parse_logs_to_ontology(logs)
+    draw_provenance_graph(nodes, edges)
+    print('[✔] Draw P-graph successfully')
 
 if __name__ == "__main__":
     main()

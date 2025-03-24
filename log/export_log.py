@@ -34,4 +34,4 @@ if __name__ == "__main__":
     if logs:
         with open(output_file, "w", encoding="utf-8") as log_file:
             log_file.write(logs)
-        print(f"[✔] Log đã được ghi vào {output_file}")
+        print(f"[✔] Exported log successfully to {output_file}")

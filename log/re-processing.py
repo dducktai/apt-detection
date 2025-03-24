@@ -54,7 +54,7 @@ if __name__ == "__main__":
     output_file = "../log/json/filtered_audit_logs.json"
 
     if not os.path.exists(input_file):
-        print(f"[❌] File {input_file} không tồn tại. Hãy kiểm tra lại đường dẫn!")
+        print(f"[❌] File {input_file} does not exist. Check the path!")
     else:
         json_output = process_logs(input_file, output_file)
-        print(f"[✔] Log đã được lọc và chuyển thành JSON tại {json_output}")
+        print(f"[✔] Filtered log, converted to json and saved to {json_output}")
