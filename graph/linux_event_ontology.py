@@ -61,6 +61,19 @@ def determine_node_type(node_type, attributes):
             except ValueError:
                 pass
         return "file"
+    elif node_type == "network":
+        name = attributes.get("name", "").lower()
+        if any(keyword in name for keyword in [".com", ".net", ".org", ".io", ".vn"]):
+            return "domain"
+        elif any(c.isdigit() for c in name) and "." in name:
+            return "ip_address"
+        elif "http://" in name or "https://" in name:
+            return "url"
+        elif "session" in name:
+            return "session"
+        elif "connection" in name:
+            return "connection"
+        return "network"
 
 def parse_logs_to_ontology(logs):
     """ Chuyển đổi audit logs thành ontology với nodes và edges """
@@ -71,7 +84,7 @@ def parse_logs_to_ontology(logs):
         if not log:
             continue
         
-        subject_id = log.get("pid")
+        subject_id = log.get("exe")
         object_id = log.get("name")
         operation = log.get("syscall", "unknown")
         timestamp = log.get("timestamp")

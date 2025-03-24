@@ -1,7 +1,7 @@
 import json
 import networkx as nx
 import matplotlib.pyplot as plt
-from linux_event_ontologyontology import load_audit_logs, parse_logs_to_ontology
+from linux_event_ontology import load_audit_logs, parse_logs_to_ontology
 
 def draw_provenance_graph(nodes, edges):
     """ Vẽ đồ thị provenance từ ontology """
