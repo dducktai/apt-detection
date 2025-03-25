@@ -51,7 +51,7 @@ def process_logs(input_file, output_file):
 
 if __name__ == "__main__":
     input_file = "../log/text/raw_logs.txt"
-    output_file = "../log/json/filtered_audit_logs.json"
+    output_file = "../log/data/filtered_audit_logs.json"
 
     if not os.path.exists(input_file):
         print(f"[❌] File {input_file} does not exist. Check the path!")
