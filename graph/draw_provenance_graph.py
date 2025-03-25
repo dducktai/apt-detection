@@ -46,7 +46,7 @@ def main():
     logs = load_audit_logs(input_file)
     nodes, edges = parse_logs_to_ontology(logs)
     draw_provenance_graph(nodes, edges)
-    print('[✔] Draw P-graph successfully')
+    print('[✔] Draw provenance graph successfully')
 
 if __name__ == "__main__":
     main()

@@ -1,4 +1,5 @@
 import json
+import re
 
 def load_audit_logs(file_path):
     """ Đọc dữ liệu audit log từ file JSON """
@@ -62,16 +63,19 @@ def determine_node_type(node_type, attributes):
                 pass
         return "file"
     elif node_type == "network":
-        name = attributes.get("name", "").lower()
+        name = attributes.get("saddr", "").lower()
+        syscall = attributes.get("syscall", "")
+        daddr = attributes.get("daddr", "")
+        
         if any(keyword in name for keyword in [".com", ".net", ".org", ".io", ".vn"]):
             return "domain"
-        elif any(c.isdigit() for c in name) and "." in name:
+        elif re.match(r'\d+\.\d+\.\d+\.\d+', name) or re.match(r'\d+\.\d+\.\d+\.\d+', daddr):
             return "ip_address"
         elif "http://" in name or "https://" in name:
             return "url"
-        elif "session" in name:
+        elif syscall in ["sendto", "recvfrom"]:
             return "session"
-        elif "connection" in name:
+        elif syscall in ["connect", "accept"]:
             return "connection"
         return "network"
 
@@ -94,7 +98,7 @@ def parse_logs_to_ontology(logs):
             nodes[subject_id] = {
                 "node_type": node_type,
                 "name": subject_id,
-                "ctag": None if node_type != "file" else None,
+                "ctag": None if node_type not in ["file"] else None,
                 "ttag": None
             }
         
@@ -103,9 +107,20 @@ def parse_logs_to_ontology(logs):
             nodes[object_id] = {
                 "node_type": node_type,
                 "name": object_id,
-                "ctag": None if node_type != "file" else None,
+                "ctag": None if node_type not in ["file"] else None,
                 "ttag": None
             }
+        
+        if "saddr" in log or "daddr" in log:
+            network_id = log.get("saddr", "") or log.get("daddr", "")
+            if network_id and network_id not in nodes:
+                node_type = determine_node_type("network", log)
+                nodes[network_id] = {
+                    "node_type": node_type,
+                    "name": network_id,
+                    "ctag": None,  # Không có ctag cho network
+                    "ttag": None
+                }
         
         if subject_id and object_id:
             edges.append({
