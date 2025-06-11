@@ -1,0 +1,99 @@
+{
+  "metapaths": {
+    "Process-File-Process": {
+      "node_types": [0, 5, 0],
+      "edge_types": [
+        [14, 16, 13, 21],
+        [11, 16]
+      ],
+      "description": "Process reads/writes file then another process loads/reads it"
+    },
+    "Process-Process": {
+      "node_types": [0, 0],
+      "edge_types": [
+        [7, 9, 2]
+      ],
+      "description": "Direct process interactions (execute, fork, clone)"
+    },
+    "Process-Network-Process": {
+      "node_types": [0, 2, 0],
+      "edge_types": [
+        [19, 4],
+        [17]
+      ],
+      "description": "Process network communication patterns"
+    },
+    "Process-Memory-Process": {
+      "node_types": [0, 6, 0],
+      "edge_types": [
+        [12],
+        [12, 15]
+      ],
+      "description": "Memory sharing between processes"
+    },
+    "File-Process-File": {
+      "node_types": [5, 0, 5],
+      "edge_types": [
+        [11, 16],
+        [5, 13, 21, 18]
+      ],
+      "description": "File accessed by process then modifies another file"
+    },
+    "Process-Socket-Process": {
+      "node_types": [0, 4, 0],
+      "edge_types": [
+        [3, 14],
+        [16, 21]
+      ],
+      "description": "Inter-process communication via sockets"
+    },
+    "Process-File-File": {
+      "node_types": [0, 5, 5],
+      "edge_types": [
+        [14, 16],
+        [10, 18]
+      ],
+      "description": "Process links/renames files"
+    },
+    "Long-Process-Chain": {
+      "node_types": [0, 5, 0, 5, 0],
+      "edge_types": [
+        [14, 16],
+        [11, 16],
+        [13, 21],
+        [11, 16]
+      ],
+      "description": "Complex process-file interaction chains"
+    }
+  },
+  "node_type_mapping": {
+    "0": "SUBJECT_PROCESS",
+    "1": "SRCSINK_UNKNOWN", 
+    "2": "NetFlowObject",
+    "3": "UnnamedPipeObject",
+    "4": "FILE_OBJECT_UNIX_SOCKET",
+    "5": "FILE_OBJECT_FILE",
+    "6": "MemoryObject",
+    "7": "FILE_OBJECT_CHAR",
+    "8": "FILE_OBJECT_DIR",
+    "9": "FILE_OBJECT_LINK",
+    "10": "FILE_OBJECT_BLOCK"
+  },
+  "edge_type_mapping": {
+    "0": "accept", "1": "change_principal", "2": "clone", "3": "close", "4": "connect",
+    "5": "create", "6": "delete", "7": "execute", "8": "exit", "9": "fork",
+    "10": "link", "11": "load", "12": "map", "13": "modify", "14": "open",
+    "15": "protect", "16": "read", "17": "receive", "18": "rename", "19": "send",
+    "20": "update", "21": "write"
+  },
+  "metapath_weights": {
+    "Process-File-Process": 1.0,
+    "Process-Process": 0.8,
+    "Process-Network-Process": 0.9,
+    "Process-Memory-Process": 0.7,
+    "File-Process-File": 0.8,
+    "Process-Socket-Process": 0.9,
+    "Process-File-File": 0.6,
+    "Long-Process-Chain": 1.2
+  }
+}
