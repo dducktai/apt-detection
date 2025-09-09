@@ -1,99 +1,97 @@
 {
   "metapaths": {
-    "Process-File-Process": {
-      "node_types": [0, 5, 0],
+    "File_Process_Network_Attack": {
+      "node_types": [0, 1, 3],
       "edge_types": [
-        [14, 16, 13, 21],
-        [11, 16]
+        [17],
+        [4]
       ],
-      "description": "Process reads/writes file then another process loads/reads it"
+      "description": "File được đọc bởi process và process thiết lập kết nối mạng. Dấu hiệu của tấn công data exfiltration hoặc C2 thông qua file độc hại."
     },
-    "Process-Process": {
-      "node_types": [0, 0],
+    "Process_Network_Connection": {
+      "node_types": [1, 3],
       "edge_types": [
-        [7, 9, 2]
+        [4]
       ],
-      "description": "Direct process interactions (execute, fork, clone)"
+      "description": "Process thiết lập kết nối mạng. Có thể là hành vi bình thường hoặc dấu hiệu của tấn công C2."
     },
-    "Process-Network-Process": {
-      "node_types": [0, 2, 0],
+    "Process_Memory_Protection": {
+      "node_types": [1, 2],
       "edge_types": [
-        [19, 4],
-        [17]
+        [16]
       ],
-      "description": "Process network communication patterns"
+      "description": "Process thay đổi quyền bảo vệ vùng nhớ. Có thể là hành vi bình thường hoặc dấu hiệu của tấn công bypass bảo vệ bộ nhớ."
     },
-    "Process-Memory-Process": {
-      "node_types": [0, 6, 0],
+    "Process_Execute_File_Read_Memory_Mapping": {
+      "node_types": [1, 1, 0, 1, 2],
       "edge_types": [
-        [12],
-        [12, 15]
+        [7],
+        [14],
+        [17],
+        [12]
       ],
-      "description": "Memory sharing between processes"
+      "description": "Process thực thi process khác, process mới mở file để đọc và map vào bộ nhớ. Dấu hiệu của tấn công process injection kết hợp file và memory mapping."
     },
-    "File-Process-File": {
-      "node_types": [5, 0, 5],
+    "File_Load_Process_File_Read_Memory_Protection": {
+      "node_types": [0, 1, 0, 1, 2],
       "edge_types": [
-        [11, 16],
-        [5, 13, 21, 18]
+        [11],
+        [14],
+        [17],
+        [16]
       ],
-      "description": "File accessed by process then modifies another file"
+      "description": "File được load vào process, process mở file khác để đọc và thay đổi quyền bảo vệ vùng nhớ. Dấu hiệu của tấn công kết hợp file và memory protection bypass."
     },
-    "Process-Socket-Process": {
-      "node_types": [0, 4, 0],
+    "Process_Memory_Mapping": {
+      "node_types": [1, 2],
       "edge_types": [
-        [3, 14],
-        [16, 21]
+        [12]
       ],
-      "description": "Inter-process communication via sockets"
+      "description": "Process map vùng nhớ. Có thể là hành vi bình thường hoặc dấu hiệu của tấn công memory manipulation."
     },
-    "Process-File-File": {
-      "node_types": [0, 5, 5],
+    "File_Read_Process_File_Read_Process_File_Chain": {
+      "node_types": [0, 1, 0, 1, 0],
       "edge_types": [
-        [14, 16],
-        [10, 18]
+        [17],
+        [14],
+        [17],
+        [14]
       ],
-      "description": "Process links/renames files"
-    },
-    "Long-Process-Chain": {
-      "node_types": [0, 5, 0, 5, 0],
-      "edge_types": [
-        [14, 16],
-        [11, 16],
-        [13, 21],
-        [11, 16]
-      ],
-      "description": "Complex process-file interaction chains"
+      "description": "File được đọc bởi process, process mở file khác để đọc bởi process khác và mở file thứ ba. Dấu hiệu của tấn công file chain execution."
     }
   },
   "node_type_mapping": {
-    "0": "SUBJECT_PROCESS",
-    "1": "SRCSINK_UNKNOWN", 
-    "2": "NetFlowObject",
-    "3": "UnnamedPipeObject",
-    "4": "FILE_OBJECT_UNIX_SOCKET",
-    "5": "FILE_OBJECT_FILE",
-    "6": "MemoryObject",
-    "7": "FILE_OBJECT_CHAR",
-    "8": "FILE_OBJECT_DIR",
-    "9": "FILE_OBJECT_LINK",
-    "10": "FILE_OBJECT_BLOCK"
+    "0": "FILE",
+    "1": "PROCESS",
+    "2": "MEMORY",
+    "3": "FLOW"
   },
   "edge_type_mapping": {
-    "0": "accept", "1": "change_principal", "2": "clone", "3": "close", "4": "connect",
-    "5": "create", "6": "delete", "7": "execute", "8": "exit", "9": "fork",
-    "10": "link", "11": "load", "12": "map", "13": "modify", "14": "open",
-    "15": "protect", "16": "read", "17": "receive", "18": "rename", "19": "send",
-    "20": "update", "21": "write"
-  },
-  "metapath_weights": {
-    "Process-File-Process": 1.0,
-    "Process-Process": 0.8,
-    "Process-Network-Process": 0.9,
-    "Process-Memory-Process": 0.7,
-    "File-Process-File": 0.8,
-    "Process-Socket-Process": 0.9,
-    "Process-File-File": 0.6,
-    "Long-Process-Chain": 1.2
+    "0": "accept",
+    "1": "bind",
+    "2": "change_principal",
+    "3": "close",
+    "4": "connect",
+    "5": "create",
+    "6": "delete",
+    "7": "execute",
+    "8": "exit",
+    "9": "fork",
+    "10": "link",
+    "11": "load",
+    "12": "map",
+    "13": "modify",
+    "14": "open",
+    "15": "other",
+    "16": "protect",
+    "17": "read",
+    "18": "read_socket_params",
+    "19": "receive",
+    "20": "rename",
+    "21": "send",
+    "22": "shm",
+    "23": "update",
+    "24": "write",
+    "25": "write_socket_params"
   }
 }
